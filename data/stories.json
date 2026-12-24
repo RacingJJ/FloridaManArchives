@@ -12,14 +12,44 @@
       "url": "https://floridamantimes.com/stories/jupiter-bagel-heist-golf-cart-getaway-four-arrested/"
     },
     {
+      "title": "Two Giant Trolls From Denmark Are Now Hiding in the Woods Near Keystone Heights",
+      "description": "Two enormous wooden trolls, built from reclaimed wood, have appeared in a Florida preserve. Visitors can search for them using clues hidden around the site.",
+      "location": "Keystone Heights, Florida",
+      "date": "2026-12-23",
+      "dateLabel": "Dec 23, 2026",
+      "category": "Odd Florida",
+      "source": "Florida Man Times",
+      "url": "https://floridamantimes.com/stories/keystone-heights-giant-danish-trolls-harald-larah-smith-lake-preserve/"
+    },
+    {
+      "title": "Florida's Famous Eagle Cam Has a New Star: A Great Horned Owl Moved Into the Nest",
+      "description": "A great horned owl moved into a well-known Southwest Florida nest and laid an egg, giving wildlife-camera watchers an unexpected new resident to follow.",
+      "location": "Southwest Florida",
+      "date": "2026-12-22",
+      "dateLabel": "Dec 22, 2026",
+      "category": "Animals",
+      "source": "Florida Man Times",
+      "url": "https://floridamantimes.com/stories/southwest-florida-eagle-cam-great-horned-owl-moves-in-lays-egg/"
+    },
+    {
       "title": "Florida Man Collects More Than 50 Fire Hydrants, Paints Them Like Gnomes and Plants Them in His Yard",
       "description": "A Tallahassee collector has turned more than 50 retired fire hydrants into a colorful yard display, with each one painted in its own style.",
       "location": "Tallahassee, Leon County",
       "date": "2026-12-22",
       "dateLabel": "Dec 22, 2026",
-      "category": "Odd Florida",
+      "category": "Florida Man",
       "source": "Florida Man Times",
       "url": "https://floridamantimes.com/stories/tallahassee-kim-the-gleaner-50-painted-fire-hydrants-yard/"
+    },
+    {
+      "title": "A 1979 Oldsmobile May Have Spent 30 Years Under a Tampa Bridge",
+      "description": "A vintage Oldsmobile was discovered underwater near the Howard Frankland Bridge. Authorities are trying to work out who owned the long-lost car.",
+      "location": "Tampa, Hillsborough County",
+      "date": "2026-12-22",
+      "dateLabel": "Dec 22, 2026",
+      "category": "Odd Florida",
+      "source": "Florida Man Times",
+      "url": "https://floridamantimes.com/stories/tampa-1979-oldsmobile-cutlass-underwater-howard-frankland-bridge-bumper-stickers/"
     },
     {
       "title": "Florida Man Stops a Driverless Tesla Cybercab on the Miami Beach Beachwalk With His Bicycle",
@@ -42,14 +72,134 @@
       "url": "https://floridamantimes.com/stories/charlie-crist-44-story-lighthouse-tropicana-field-site/"
     },
     {
-      "title": "Florida Man Moves Onto a School Bus Roof and Won't Come Down Until Panama City Hands Over 10,000 Toys",
-      "description": "For the 15th year, a local toy-drive organizer climbed onto a school bus as a publicity stunt to encourage donations for children. The drive supports Toys for Tots.",
+      "title": "Florida Man Moves Onto a School Bus Roof to Promote a 10,000-Toy Drive",
+      "description": "A longtime Panama City toy-drive organizer used a school-bus rooftop publicity stunt to encourage donations for children. The annual campaign supports Toys for Tots.",
       "location": "Panama City, Bay County",
       "date": "2026-12-07",
       "dateLabel": "Dec 7, 2026",
-      "category": "Odd Florida",
+      "category": "Florida Man",
       "source": "Florida Man Times",
       "url": "https://floridamantimes.com/stories/ole-saint-skip-panama-city-bus-roof-10000-toys-stuff-the-bus/"
+    },
+    {
+      "title": "A Banana-Costumed Orlando Woman Became an Unexpected 911 Hero",
+      "description": "On her way home from a Halloween party, a woman dressed as a banana stopped at a crash scene and called 911. The unusual outfit helped turn an ordinary act of help into a viral moment.",
+      "location": "Orlando, Orange County",
+      "date": "2026-10-31",
+      "dateLabel": "2026, Halloween",
+      "category": "Odd Florida",
+      "source": "Flamingo Magazine",
+      "url": "https://flamingomag.com/the-wackiest-florida-headlines-of-2026/"
+    },
+    {
+      "title": "A Basset Hound Named Arnie Ran for Mayor in Tallahassee",
+      "description": "A local basset hound entered the Tallahassee mayoral race as a novelty candidate. Arnie did not win, but the campaign earned plenty of attention and pats.",
+      "location": "Tallahassee, Leon County",
+      "date": "2026-11-03",
+      "dateLabel": "2026, election season",
+      "category": "Animals",
+      "source": "Flamingo Magazine",
+      "url": "https://flamingomag.com/the-wackiest-florida-headlines-of-2026/"
+    },
+    {
+      "title": "Casselberry Residents Packed a Meeting to Debate the City's Roving Peacocks",
+      "description": "A growing peacock population became a neighborhood talking point, drawing residents to a city commission meeting to discuss how the birds should be treated.",
+      "location": "Casselberry, Seminole County",
+      "date": "2026-09-01",
+      "dateLabel": "2026",
+      "category": "Animals",
+      "source": "Flamingo Magazine",
+      "url": "https://flamingomag.com/the-wackiest-florida-headlines-of-2026/"
+    },
+    {
+      "title": "A Pelican Knocked on a NOAA Office Door for Help",
+      "description": "A pelican tangled in fishing line approached a NOAA office in Panama City. Biologists removed the line and released the bird back into the wild.",
+      "location": "Panama City, Bay County",
+      "date": "2026-08-01",
+      "dateLabel": "2026",
+      "category": "Animals",
+      "source": "Flamingo Magazine",
+      "url": "https://flamingomag.com/the-wackiest-florida-headlines-of-2026/"
+    },
+    {
+      "title": "A Tallahassee Jogger Reportedly Kept Getting Interrupted by a Very Bold Owl",
+      "description": "A Leon County commissioner said an owl repeatedly interrupted morning jogs. The bird became one of the year's memorable wildlife stories.",
+      "location": "Tallahassee, Leon County",
+      "date": "2026-06-01",
+      "dateLabel": "2026",
+      "category": "Animals",
+      "source": "Flamingo Magazine",
+      "url": "https://flamingomag.com/the-wackiest-florida-headlines-of-2026/"
+    },
+    {
+      "title": "Florida Officials Discovered 11 Unpermitted License-Plate Cameras",
+      "description": "After St. Lucie County removed its permitted license-plate cameras over privacy concerns, officials discovered 11 additional cameras that were not permitted or owned by law enforcement.",
+      "location": "St. Lucie County, Florida",
+      "date": "2026-05-01",
+      "dateLabel": "2026",
+      "category": "Odd Florida",
+      "source": "Flamingo Magazine",
+      "url": "https://flamingomag.com/the-wackiest-florida-headlines-of-2026/"
+    },
+    {
+      "title": "A Wild Boar Crashed Through a Florida Home and Refused to Leave",
+      "description": "A Florida man and his dog survived an unexpected visit when a wild boar came through a glass door and stayed inside the home. The unusual encounter was reported by local authorities.",
+      "location": "Florida",
+      "date": "2025-09-09",
+      "dateLabel": "Sep 9, 2025",
+      "category": "Animals",
+      "source": "News4JAX",
+      "url": "https://www.news4jax.com/news/florida/2025/09/09/florida-man-dog-survive-encounter-with-wild-boar-that-crashed-through-glass-door-refused-to-leave-home/"
+    },
+    {
+      "title": "An Opossum With a Sweet Tooth Ate an Entire Chocolate Cake",
+      "description": "A South Florida opossum was taken in for care after eating an entire chocolate cake around Valentine's Day. The animal's unusual snack made local news.",
+      "location": "South Florida",
+      "date": "2025-02-18",
+      "dateLabel": "Feb 18, 2025",
+      "category": "Animals",
+      "source": "WPLG Local 10",
+      "url": "https://www.local10.com/news/local/2025/02/18/opossum-with-sweet-tooth-devours-entire-chocolate-cake/"
+    },
+    {
+      "title": "A Monkey Sighting at an Orange Park Apartment Complex Sparked Curiosity",
+      "description": "Residents reported a monkey sighting at an apartment complex, prompting questions about where the animal came from and whether it belonged to anyone.",
+      "location": "Orange Park, Clay County",
+      "date": "2024-11-26",
+      "dateLabel": "Nov 26, 2024",
+      "category": "Animals",
+      "source": "News4JAX",
+      "url": "https://www.news4jax.com/news/florida/2024/11/26/monkey-sighting-at-orange-park-apartment-complex-sparks-curiosity-questions/"
+    },
+    {
+      "title": "A Rare White Alligator Found a Home at a Florida Reptile Park",
+      "description": "A rare pale alligator was born at a Florida reptile park, drawing attention from visitors and wildlife fans.",
+      "location": "Florida",
+      "date": "2023-12-08",
+      "dateLabel": "Dec 8, 2023",
+      "category": "Animals",
+      "source": "News4JAX",
+      "url": "https://www.news4jax.com/news/weird-news/2023/12/08/extremely-rare-white-leucistic-alligator-is-born-at-a-florida-reptile-park/"
+    },
+    {
+      "title": "A Jacksonville Couple Got Married in a Car Wash",
+      "description": "A couple chose an unconventional venue for their wedding ceremony: a car wash in Jacksonville. The unusual setting turned their big day into a local feature story.",
+      "location": "Jacksonville, Duval County",
+      "date": "2023-12-05",
+      "dateLabel": "Dec 5, 2023",
+      "category": "Odd Florida",
+      "source": "News4JAX",
+      "url": "https://www.news4jax.com/news/local/2023/12/05/a-squeaky-clean-i-do-jacksonville-couple-gets-married-in-car-wash/"
+    },
+    {
+      "title": "A Florida Man Found a Winning Lottery Ticket While Cleaning His House",
+      "description": "A long-forgotten lottery ticket turned up during a home clean-out and proved to be a winner, making for an unexpected household discovery.",
+      "location": "Florida",
+      "date": "2021-07-07",
+      "dateLabel": "Jul 7, 2021",
+      "category": "Odd Florida",
+      "source": "WPLG Local 10",
+      "url": "https://www.local10.com/news/florida/2021/07/07/florida-man-finds-winning-powerball-ticket-cleaning-his-house/"
     }
   ]
 }
