@@ -54,7 +54,7 @@ const fictional=[
 function shuffleFiction(){let picks=[...fictional].sort(()=>Math.random()-.5).slice(0,4);$("#fictionlist").innerHTML=picks.map(t=>'<div class="fake"><small>MADE UP · NOT A REAL STORY</small>'+escapeHTML(t)+'</div>').join("")}
 async function loadStories(){try{const r=await fetch("./data/stories.json?cache="+Date.now());if(!r.ok)throw Error("Could not load archive");const data=await r.json();allStories=data.stories||[];renderCategories();$("#updated").textContent=data.updated?new Date(data.updated).toLocaleString():"starter archive";render()}catch(e){$("#stories").innerHTML='<div class="empty">Could not load the archive data. Try refreshing the page.</div>';$("#updated").textContent="unavailable"}}
 $("#search").addEventListener("input",render);$("#sort").addEventListener("change",render);$("#refresh").addEventListener("click",loadStories);$("#shuffle").addEventListener("click",shuffleFiction);
-document.querySelectorAll(".tab").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".tab").forEach(x=>x.classList.remove("active"));b.classList.add("active");activeCategory=b.dataset.cat;render()}));
-shuffleFiction();loadStories();
+document.querySelector("#categories").addEventListener("click",e=>{const b=e.target.closest("[data-cat]");if(!b)return;activeCategory=b.dataset.cat;renderCategories();render()});
+renderSources();shuffleFiction();loadStories();
 </script>
 </body></html>
