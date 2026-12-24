@@ -52,36 +52,6 @@
       "url": "https://floridamantimes.com/stories/tampa-1979-oldsmobile-cutlass-underwater-howard-frankland-bridge-bumper-stickers/"
     },
     {
-      "title": "Florida Man Stops a Driverless Tesla Cybercab on the Miami Beach Beachwalk With His Bicycle",
-      "description": "A driverless taxi reportedly entered a pedestrian path in Miami Beach. A cyclist placed his bicycle in front of it, and the vehicle stopped; nobody was hurt.",
-      "location": "Miami Beach, Miami-Dade County",
-      "date": "2026-12-17",
-      "dateLabel": "Dec 17, 2026",
-      "category": "Florida Man",
-      "source": "Florida Man Times",
-      "url": "https://floridamantimes.com/stories/miami-beach-cyclist-stops-driverless-tesla-cybercab-on-beachwalk/"
-    },
-    {
-      "title": "St. Pete's Next Mayor Reportedly Wants a 44-Story Lighthouse at the Trop Site",
-      "description": "A report says a proposed landmark for the redeveloped Tropicana Field site could be a 44-story lighthouse. No public design or official cost estimate had been released in the report.",
-      "location": "St. Petersburg, Pinellas County",
-      "date": "2026-12-14",
-      "dateLabel": "Dec 14, 2026",
-      "category": "Odd Florida",
-      "source": "Florida Man Times",
-      "url": "https://floridamantimes.com/stories/charlie-crist-44-story-lighthouse-tropicana-field-site/"
-    },
-    {
-      "title": "Florida Man Moves Onto a School Bus Roof to Promote a 10,000-Toy Drive",
-      "description": "A longtime Panama City toy-drive organizer used a school-bus rooftop publicity stunt to encourage donations for children. The annual campaign supports Toys for Tots.",
-      "location": "Panama City, Bay County",
-      "date": "2026-12-07",
-      "dateLabel": "Dec 7, 2026",
-      "category": "Florida Man",
-      "source": "Florida Man Times",
-      "url": "https://floridamantimes.com/stories/ole-saint-skip-panama-city-bus-roof-10000-toys-stuff-the-bus/"
-    },
-    {
       "title": "A Banana-Costumed Orlando Woman Became an Unexpected 911 Hero",
       "description": "On her way home from a Halloween party, a woman dressed as a banana stopped at a crash scene and called 911. The unusual outfit helped turn an ordinary act of help into a viral moment.",
       "location": "Orlando, Orange County",
@@ -140,6 +110,96 @@
       "category": "Odd Florida",
       "source": "Flamingo Magazine",
       "url": "https://flamingomag.com/the-wackiest-florida-headlines-of-2026/"
+    },
+    {
+      "title": "A Lyft Driver Used AI-Generated Photos to Claim Passengers Damaged His Car",
+      "description": "A Boca Raton driver submitted damage photos that passengers noticed carried an AI-generation mark. Lyft apologized and said the driver would no longer work on its platform.",
+      "location": "Boca Raton, Palm Beach County",
+      "date": "2026-12-21",
+      "dateLabel": "Dec 21, 2026 roundup",
+      "category": "Odd Florida",
+      "source": "Flamingo Magazine",
+      "url": "https://flamingomag.com/the-wackiest-florida-headlines-of-2026/"
+    },
+    {
+      "title": "A Florida A&M Flyer Lost the Word 'Black' Because of a Mistaken Delete-All",
+      "description": "A university official told students a flyer for Black History Month events needed a word removed. The university later said the instruction was a mistake.",
+      "location": "Tallahassee, Leon County",
+      "date": "2026-12-21",
+      "dateLabel": "Dec 21, 2026 roundup",
+      "category": "Odd Florida",
+      "source": "Flamingo Magazine",
+      "url": "https://flamingomag.com/the-wackiest-florida-headlines-of-2026/"
+    },
+    {
+      "title": "Delray Beach Officials Thought a State Law Meant They Could Not Sponsor Their St. Patrick's Day Parade",
+      "description": "City officials decided a state law affected sponsorship of the popular parade. The governor publicly criticized the city's interpretation, turning a local event question into a statewide debate.",
+      "location": "Delray Beach, Palm Beach County",
+      "date": "2026-12-21",
+      "dateLabel": "Dec 21, 2026 roundup",
+      "category": "Odd Florida",
+      "source": "Flamingo Magazine",
+      "url": "https://flamingomag.com/the-wackiest-florida-headlines-of-2026/"
+    },
+    {
+      "title": "A Florida Embezzlement Suspect Appeared to Log Into Work While Supposedly in a Coma",
+      "description": "A West Palm Beach business reported that an employee accused of taking company money claimed to be in a coma. The company's IT staff reportedly found a recent login to his work computer.",
+      "location": "West Palm Beach, Palm Beach County",
+      "date": "2026-12-21",
+      "dateLabel": "Dec 21, 2026 roundup",
+      "category": "Florida Man",
+      "source": "Flamingo Magazine",
+      "url": "https://flamingomag.com/the-wackiest-florida-headlines-of-2026/"
+    },
+    {
+      "title": "A Hialeah Burglar Got Locked Inside the Landscaping Van He Was Trying to Rob",
+      "description": "A man who entered a landscaping van to take equipment reportedly found himself locked inside when the owner shut the doors. People nearby heard him calling for help.",
+      "location": "Hialeah, Miami-Dade County",
+      "date": "2026-12-21",
+      "dateLabel": "Dec 21, 2026 roundup",
+      "category": "Florida Man",
+      "source": "Flamingo Magazine",
+      "url": "https://flamingomag.com/the-wackiest-florida-headlines-of-2026/"
+    },
+    {
+      "title": "A Vero Beach Woman Kept Returning to Publix for the Same $6.49 Bag of Banana Chips",
+      "description": "A Vero Beach woman was accused of repeatedly taking the same store-brand snack from multiple Publix locations. The low price of the item made the repeated reports especially memorable.",
+      "location": "Vero Beach, Indian River County",
+      "date": "2026-12-21",
+      "dateLabel": "Dec 21, 2026 roundup",
+      "category": "Florida Woman",
+      "source": "Flamingo Magazine",
+      "url": "https://flamingomag.com/the-wackiest-florida-headlines-of-2026/"
+    },
+    {
+      "title": "Florida Man Stops a Driverless Tesla Cybercab on the Miami Beach Beachwalk With His Bicycle",
+      "description": "A driverless taxi reportedly entered a pedestrian path in Miami Beach. A cyclist placed his bicycle in front of it, and the vehicle stopped; nobody was hurt.",
+      "location": "Miami Beach, Miami-Dade County",
+      "date": "2026-12-17",
+      "dateLabel": "Dec 17, 2026",
+      "category": "Florida Man",
+      "source": "Florida Man Times",
+      "url": "https://floridamantimes.com/stories/miami-beach-cyclist-stops-driverless-tesla-cybercab-on-beachwalk/"
+    },
+    {
+      "title": "St. Pete's Next Mayor Reportedly Wants a 44-Story Lighthouse at the Trop Site",
+      "description": "A report says a proposed landmark for the redeveloped Tropicana Field site could be a 44-story lighthouse. No public design or official cost estimate had been released in the report.",
+      "location": "St. Petersburg, Pinellas County",
+      "date": "2026-12-14",
+      "dateLabel": "Dec 14, 2026",
+      "category": "Odd Florida",
+      "source": "Florida Man Times",
+      "url": "https://floridamantimes.com/stories/charlie-crist-44-story-lighthouse-tropicana-field-site/"
+    },
+    {
+      "title": "Florida Man Moves Onto a School Bus Roof to Promote a 10,000-Toy Drive",
+      "description": "A longtime Panama City toy-drive organizer used a school-bus rooftop publicity stunt to encourage donations for children. The annual campaign supports Toys for Tots.",
+      "location": "Panama City, Bay County",
+      "date": "2026-12-07",
+      "dateLabel": "Dec 7, 2026",
+      "category": "Florida Man",
+      "source": "Florida Man Times",
+      "url": "https://floridamantimes.com/stories/ole-saint-skip-panama-city-bus-roof-10000-toys-stuff-the-bus/"
     },
     {
       "title": "A Wild Boar Crashed Through a Florida Home and Refused to Leave",
