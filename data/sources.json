@@ -1,0 +1,9 @@
+[
+ {"name":"Florida Man Times","url":"https://floridamantimes.com/section/florida-man/","feed":"https://floridamantimes.com/feed.xml","coverage":"Florida odd-news reporting and Florida Man headlines","automatic":true},
+ {"name":"FloridaMan.com","url":"https://floridaman.com/","feed":"https://floridaman.com/feed/","coverage":"Daily Florida Man stories and historical archives","automatic":true},
+ {"name":"Flamingo Magazine","url":"https://flamingomag.com/the-wackiest-florida-headlines-of-2026/","coverage":"Florida culture and year-end roundups of unusual real stories","automatic":false},
+ {"name":"ClickOrlando — Strange Florida","url":"https://www.clickorlando.com/topic/Strange_Florida/","coverage":"Central Florida unusual news and local reporting","automatic":false},
+ {"name":"News4JAX — Weird News","url":"https://www.news4jax.com/topic/Weird_News/","coverage":"Northeast Florida and statewide unusual news","automatic":false},
+ {"name":"WPLG Local 10 — Weird News","url":"https://www.local10.com/news/weird-news/","coverage":"South Florida odd-news reporting","automatic":false},
+ {"name":"Florida Daily — Weird Florida","url":"https://floridadaily.com/weird/","feed":"https://floridadaily.com/feed/","coverage":"Florida news and occasional unusual-story features","automatic":false}
+]
