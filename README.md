@@ -31,7 +31,7 @@ Then visit `http://localhost:8000`.
 
 ## Automatic updates
 
-The workflow at `.github/workflows/update-stories.yml` runs every six hours and can also be started manually from **Actions → Update Florida headlines → Run workflow**. It imports the Florida Man Times RSS feed into `data/stories.json`.
+The workflow at `.github/workflows/update-stories.yml` runs every hour and can also be started manually from **Actions → Update Florida headlines → Run workflow**. It imports the Florida Man Times RSS feed into `data/stories.json`.
 
 The importer keeps matching odd-news headlines and preserves the starter archive. RSS availability and publisher feed contents can change, so check the source link for the full original report.
 
